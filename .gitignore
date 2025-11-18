@@ -1,0 +1,108 @@
+# ==========================================
+# EXPRESS REST API - GITIGNORE
+# ==========================================
+
+# ==========================================
+# DEPENDENCIES
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.yarn-integrity
+.pnp.*
+package-lock.json
+
+# ==========================================
+# ENVIRONMENT VARIABLES
+# ==========================================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# ==========================================
+# BUILD & DIST
+# ==========================================
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# ==========================================
+# LOGS
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ==========================================
+# TESTING & COVERAGE
+# ==========================================
+coverage/
+.nyc_output/
+*.lcov
+.jest/
+
+# ==========================================
+# IDE & EDITOR
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+
+# ==========================================
+# OS FILES
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+*.tmp
+*.temp
+.cache/
+tmp/
+
+# ==========================================
+# UPLOADS & USER DATA
+# ==========================================
+uploads/
+public/uploads/
+storage/
+
+# ==========================================
+# DATABASE
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# SENSITIVE DATA
+# ==========================================
+*.pem
+*.key
+*.cert
+*.p12
+secrets/
+credentials/
